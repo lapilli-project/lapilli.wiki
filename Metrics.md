@@ -139,6 +139,18 @@ and `lapilli_goal_weeks_met` counts its occurrences met that ended in those
 twelve weeks, so it can be over `lapilli_weeks_counted`
 ([The numbers](https://github.com/lapilli-project/lapilli/wiki/The-numbers,-and-how-to-count-them-again#the-metrics)).
 
+## Expectations
+
+What rules are held to after they are deployed
+([design/expectations.md](https://github.com/lapilli-project/lapilli/blob/main/docs/design/expectations.md)), as the leader last
+checked them, from the ledger: no series with none held.
+
+| Metric | Labels | What it counts |
+|---|---|---|
+| `lapilli_expectations_held` | | The expectations rules are held to, each rule to each budget, catch and scenario that holds it |
+| `lapilli_expectations_broken` | | Of them, those broken: a budget in the week so far or the last whole week, a catch, or a scenario |
+| `lapilli_rule_expectations_broken` | `rule` | Each rule's expectations broken, as `lapilli_expectations_broken` counts them; 500 rules at most |
+
 ## What Lapilli came to
 
 The Outcomes page's numbers ([Keep judging](https://github.com/lapilli-project/lapilli/wiki/Keep-judging)), from the ledger.
