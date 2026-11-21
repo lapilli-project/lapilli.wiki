@@ -44,6 +44,25 @@ history at another severity fired within twelve weeks, it has none. With
 none tied to it, it has no record: it isn't among the rules that never
 fired, and retiring it isn't proposed.
 
+## Other monitoring tools
+
+Datadog's monitors and New Relic's alert conditions aren't read as rules,
+so they are neither replayed nor listed; what they fired is judged the same
+way, from two more scripts in [recipes/firings](https://github.com/lapilli-project/lapilli/blob/main/recipes/firings):
+
+| Tool | Script | Its history |
+|---|---|---|
+| Datadog | `datadog.sh` (the Events API, the events monitors write) | 15 months |
+| New Relic | `newrelic.sh` (`NrAiIncident` events, with NRQL through NerdGraph) | what the account keeps |
+
+Each firing is one of a monitor's groups (Datadog), or one incident of a
+condition (New Relic), from when it triggered until it recovered or closed,
+labelled with its tags, its priority as `severity` and the monitor's or
+condition's ID as `alarm_id`. Both read their keys from files and are
+copied into `lapilli serve` by `put.sh`, as the clouds' are. They are
+checked against the answers each tool's documentation shows, not against
+real accounts; the scripts' README says what that leaves unknown.
+
 ---
 
 This page is copied from [docs/cloud-alarms.md](https://github.com/lapilli-project/lapilli/blob/main/docs/cloud-alarms.md), where it is changed: a pull request there changes it here.

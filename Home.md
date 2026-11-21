@@ -25,7 +25,8 @@ Lapilli is, and how to install it.
 - [The numbers](https://github.com/lapilli-project/lapilli/wiki/The-numbers,-and-how-to-count-them-again): what each number is, and how to count it again
   from the report, without Lapilli
 - [A cloud's own alarms](https://github.com/lapilli-project/lapilli/wiki/A-cloud's-own-alarms): judging what CloudWatch, Azure
-  Monitor, Google Cloud and OCI alarms fired
+  Monitor, Google Cloud and OCI alarms fired, and Datadog's monitors and
+  New Relic's alert conditions
 - [Rules on logs: Loki](https://github.com/lapilli-project/lapilli/wiki/Rules-on-logs-Loki): LogQL rules replayed against Loki
 - [Is the replay right?](https://github.com/lapilli-project/lapilli/wiki/Is-the-replay-right): `--check-replay`, the replay
   beside what really fired
@@ -67,7 +68,7 @@ Lapilli is, and how to install it.
 ## Reference
 
 - [Commands](https://github.com/lapilli-project/lapilli/wiki/Commands): every option of `lapilli verdict`, `serve`,
-  `preflight` and `ledger`, as `-h` prints it
+  `preflight`, `ledger` and `impact`, as `-h` prints it
 - [The HTTP API](https://github.com/lapilli-project/lapilli/wiki/The-HTTP-API): every endpoint `lapilli serve` answers on, and the
   role each needs
 - [Metrics](https://github.com/lapilli-project/lapilli/wiki/Metrics): every metric `lapilli serve` exposes at `/metrics`
