@@ -7,8 +7,9 @@ Lapilli is, and how to install it.
 
 ## Start here
 
-- [Getting started](https://github.com/lapilli-project/lapilli/wiki/Getting-started): install it, write down an incident
-  or two, and read a first report on your own alerts; then keep judging with
+- [Getting started](https://github.com/lapilli-project/lapilli/wiki/Getting-started): a first report on sample data
+  with `lapilli demo`; then install it, write down an incident or two, and
+  read a first report on your own alerts; then keep judging with
   `lapilli serve`
 - [Words](https://github.com/lapilli-project/lapilli/wiki/Words): stones, firings, incidents, the ledger, and the
   rest of the words these pages use
@@ -38,14 +39,16 @@ Lapilli is, and how to install it.
 - [Before a change is merged](https://github.com/lapilli-project/lapilli/wiki/Before-a-change-is-merged): `--compare`, the rules proposed
   beside the rules in place, and what a rule is expected to do (`--expect`)
 - [Pull request backtests in CI](https://github.com/lapilli-project/lapilli/wiki/Pull-request-backtests-in-CI): the backtest as a comment
-  on each pull request that changes alert rules
+  on each pull request that changes alert rules, and a commit status that
+  can stop the merge
 
 ## Incidents
 
 - [Incidents kept elsewhere](https://github.com/lapilli-project/lapilli/wiki/Incidents-kept-elsewhere): the incident log copied from
-  where it is kept
+  where it is kept, and the alerts its tool linked to each
 - [Incidents nobody wrote down](https://github.com/lapilli-project/lapilli/wiki/Incidents-nobody-wrote-down): `--impact`, incidents found in a
-  signal of user impact
+  signal of user impact, and `lapilli impact suggest`, which says which
+  signal your history has
 
 ## Reports
 
@@ -60,7 +63,7 @@ Lapilli is, and how to install it.
   goals; checking it before it is deployed, the ledger in Postgres, several
   replicas, firings recorded elsewhere, tasks kept in step with a tracker
 - [Notifications as they were sent](https://github.com/lapilli-project/lapilli/wiki/Notifications-as-they-were-sent): the notifications
-  kept beside the firings
+  kept beside the firings, and why a firing paged no one
 - [Changing rules](https://github.com/lapilli-project/lapilli/wiki/Changing-rules): proposals, approval, and the change
   made where the rule is kept
 - [Ask it from an agent](https://github.com/lapilli-project/lapilli/wiki/Ask-it-from-an-agent): MCP at `/mcp`
@@ -68,7 +71,7 @@ Lapilli is, and how to install it.
 ## Reference
 
 - [Commands](https://github.com/lapilli-project/lapilli/wiki/Commands): every option of `lapilli verdict`, `serve`,
-  `preflight`, `ledger` and `impact`, as `-h` prints it
+  `preflight`, `ledger`, `impact` and `demo`, as `-h` prints it
 - [The HTTP API](https://github.com/lapilli-project/lapilli/wiki/The-HTTP-API): every endpoint `lapilli serve` answers on, and the
   role each needs
 - [Metrics](https://github.com/lapilli-project/lapilli/wiki/Metrics): every metric `lapilli serve` exposes at `/metrics`
