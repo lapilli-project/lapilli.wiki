@@ -5,6 +5,7 @@
 - [Getting started](https://github.com/lapilli-project/lapilli/wiki/Getting-started)
 - [Words](https://github.com/lapilli-project/lapilli/wiki/Words)
 - [Questions](https://github.com/lapilli-project/lapilli/wiki/Questions)
+- [What it reads, keeps and sends](https://github.com/lapilli-project/lapilli/wiki/What-it-reads,-keeps-and-sends)
 
 **Judging a period**
 
