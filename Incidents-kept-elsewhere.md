@@ -110,6 +110,9 @@ counted as anyone's use of Lapilli, and isn't told to the notice webhook, since 
 tool has told people already. The port takes one write at a time, 20 a second,
 and the ledger keeps 20,000 copied incidents at most.
 
+In the chart, `serve.incidentsAPI.copy` runs these scripts as CronJobs
+([Copying incidents and opening pull requests from the chart](https://github.com/lapilli-project/lapilli/wiki/Keep-judging#copying-incidents-and-opening-pull-requests-from-the-chart)).
+
 ---
 
 This page is copied from [docs/incidents.md](https://github.com/lapilli-project/lapilli/blob/main/docs/incidents.md), where it is changed: a pull request there changes it here.
