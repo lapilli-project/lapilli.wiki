@@ -22,12 +22,15 @@ Lapilli is, and how to install it.
 ## Judging a period
 
 - [How it judges](https://github.com/lapilli-project/lapilli/wiki/How-it-judges): where firings and incidents come from,
-  when a firing catches an incident, noisy rules and what to change, what a
-  rule adds, when firings came, near misses, rules that changed
+  when a firing catches an incident, noisy rules and what to change, what people
+  did, what a rule adds, when firings came, near misses, rules that changed
 - [Use `lapilli verdict`](https://github.com/lapilli-project/lapilli/wiki/Use-lapilli-verdict): the commands, the reports it writes,
   the data sources it reads and how fast, and when it fails
 - [The numbers](https://github.com/lapilli-project/lapilli/wiki/The-numbers,-and-how-to-count-them-again): what each number is, and how to count it again
   from the report, without Lapilli
+- [What people did when a rule fired](https://github.com/lapilli-project/lapilli/wiki/What-people-did-when-a-rule-fired): `--responses`,
+  `--rollouts` and `--deploys`, each firing's response, and rules found noisy
+  by whether their firings were useful
 - [A cloud's own alarms](https://github.com/lapilli-project/lapilli/wiki/A-cloud's-own-alarms): judging what CloudWatch, Azure
   Monitor, Google Cloud and OCI alarms fired, and Datadog's monitors and
   New Relic's alert conditions

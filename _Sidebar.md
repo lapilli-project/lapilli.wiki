@@ -12,6 +12,7 @@
 - [How it judges](https://github.com/lapilli-project/lapilli/wiki/How-it-judges)
 - [Use `lapilli verdict`](https://github.com/lapilli-project/lapilli/wiki/Use-lapilli-verdict)
 - [The numbers](https://github.com/lapilli-project/lapilli/wiki/The-numbers,-and-how-to-count-them-again)
+- [What people did when a rule fired](https://github.com/lapilli-project/lapilli/wiki/What-people-did-when-a-rule-fired)
 - [A cloud's own alarms](https://github.com/lapilli-project/lapilli/wiki/A-cloud's-own-alarms)
 - [Rules on logs: Loki](https://github.com/lapilli-project/lapilli/wiki/Rules-on-logs-Loki)
 - [Is the replay right?](https://github.com/lapilli-project/lapilli/wiki/Is-the-replay-right)
