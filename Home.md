@@ -35,6 +35,9 @@ Lapilli is, and how to install it.
   Monitor, Google Cloud and OCI alarms fired, and Datadog's monitors and
   New Relic's alert conditions
 - [Rules on logs: Loki](https://github.com/lapilli-project/lapilli/wiki/Rules-on-logs-Loki): LogQL rules replayed against Loki
+- [Who a firing reached, worked out](https://github.com/lapilli-project/lapilli/wiki/Who-a-firing-reached,-worked-out): given the
+  alert manager's configuration, which receivers each firing reached, which
+  notifications page someone, and what muted it; worked out, not recorded
 - [Is the replay right?](https://github.com/lapilli-project/lapilli/wiki/Is-the-replay-right): `--check-replay`, the replay
   beside what really fired
 - [What an alert says](https://github.com/lapilli-project/lapilli/wiki/What-an-alert-says): `--check-content`, what each rule

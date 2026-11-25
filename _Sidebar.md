@@ -15,6 +15,7 @@
 - [What people did when a rule fired](https://github.com/lapilli-project/lapilli/wiki/What-people-did-when-a-rule-fired)
 - [A cloud's own alarms](https://github.com/lapilli-project/lapilli/wiki/A-cloud's-own-alarms)
 - [Rules on logs: Loki](https://github.com/lapilli-project/lapilli/wiki/Rules-on-logs-Loki)
+- [Who a firing reached, worked out](https://github.com/lapilli-project/lapilli/wiki/Who-a-firing-reached,-worked-out)
 - [Is the replay right?](https://github.com/lapilli-project/lapilli/wiki/Is-the-replay-right)
 - [What an alert says](https://github.com/lapilli-project/lapilli/wiki/What-an-alert-says)
 

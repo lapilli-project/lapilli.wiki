@@ -324,6 +324,16 @@ DIR`. See [How it judges](https://github.com/lapilli-project/lapilli/wiki/How-it
 A firing that caught an incident. See
 [The numbers](https://github.com/lapilli-project/lapilli/wiki/The-numbers,-and-how-to-count-them-again#a-white-or-a-black-stone).
 
+### Worked out
+
+A number that is a model's, not a record: what the alert manager would have done
+with the firings, from its configuration (`--alertmanager-config`), not what it
+did. NOTIFIED, PAGED and the rest of [Who a firing reached, worked
+out](https://github.com/lapilli-project/lapilli/wiki/Who-a-firing-reached,-worked-out) are; `lapilli serve`'s notifications, kept as
+they were sent ([Notifications as they were sent](https://github.com/lapilli-project/lapilli/wiki/Notifications-as-they-were-sent)), aren't.
+Everything that shows one says so, and a field, a column or a metric of one has
+`worked_out` in its name or beside it.
+
 ---
 
 This page is copied from [docs/glossary.md](https://github.com/lapilli-project/lapilli/blob/main/docs/glossary.md), where it is changed: a pull request there changes it here.
