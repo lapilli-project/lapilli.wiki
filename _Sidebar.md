@@ -28,6 +28,7 @@
 
 - [Incidents kept elsewhere](https://github.com/lapilli-project/lapilli/wiki/Incidents-kept-elsewhere)
 - [Incidents nobody wrote down](https://github.com/lapilli-project/lapilli/wiki/Incidents-nobody-wrote-down)
+- [An alert on a dependency](https://github.com/lapilli-project/lapilli/wiki/An-alert-on-a-dependency)
 
 **Reports**
 
