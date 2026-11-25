@@ -114,7 +114,7 @@ A firing is judged when the record was kept at its time: an incident was
 on at some time in the two weeks before it, a signal of impact was read
 over its time, or it caught one. Any other is counted, not judged: it is in
 no precision and makes no rule noisy. The UI marks it "? Not judged".
-`lapilli serve` judges by week. See [The numbers](https://github.com/lapilli-project/lapilli/wiki/The-numbers,-and-how-to-count-them-again#no-record).
+`lapilli serve` judges by day, in `--tz` (by week with `--record-by-week`). See [The numbers](https://github.com/lapilli-project/lapilli/wiki/The-numbers,-and-how-to-count-them-again#no-record).
 
 ### Lead
 
