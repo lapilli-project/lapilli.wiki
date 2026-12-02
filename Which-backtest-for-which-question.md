@@ -35,6 +35,20 @@ differ. A recording rule the change makes is written into the alerts that
 read it, on both sides. In CI it is a pull request comment
 ([Pull request backtests](https://github.com/lapilli-project/lapilli/wiki/Pull-request-backtests-in-CI), [compare.md](https://github.com/lapilli-project/lapilli/wiki/Before-a-change-is-merged)).
 
+## How sure is it?
+
+```sh
+lapilli verdict --rules rules/ --incidents incidents.yaml --since 28d --intervals
+```
+
+A precision of 60% may be 3 firings of 5 or 300 of 500. `--intervals`
+gives each precision the range it could be in, with 95% confidence:
+`60% (23–88%)`, wide for a rule that fired a few times
+([verdict.md](https://github.com/lapilli-project/lapilli/wiki/Use-lapilli-verdict#how-little-a-precision-rests-on)). Beside a
+backtest on a proposal's page, `lapilli serve` shows the track record of
+backtests made before, and says the range itself when the version proposed
+had under ten firings judged ([design/howsure.md](https://github.com/lapilli-project/lapilli/blob/main/docs/design/howsure.md)).
+
 ## Does the change do the same each week?
 
 ```sh
