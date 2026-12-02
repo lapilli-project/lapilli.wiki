@@ -24,6 +24,9 @@ Lapilli is, and how to install it.
 - [How it judges](https://github.com/lapilli-project/lapilli/wiki/How-it-judges): where firings and incidents come from,
   when a firing catches an incident, noisy rules and what to change, what people
   did, what a rule adds, when firings came, near misses, rules that changed
+- [Which backtest for which question](https://github.com/lapilli-project/lapilli/wiki/Which-backtest-for-which-question): each week,
+  before a merge, a new rule, after an incident, which number or `for`,
+  whether a change holds each week, and what it won't answer
 - [Use `lapilli verdict`](https://github.com/lapilli-project/lapilli/wiki/Use-lapilli-verdict): the commands, the reports it writes,
   the data sources it reads and how fast, and when it fails
 - [The numbers](https://github.com/lapilli-project/lapilli/wiki/The-numbers,-and-how-to-count-them-again): what each number is, and how to count it again

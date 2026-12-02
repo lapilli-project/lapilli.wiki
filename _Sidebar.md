@@ -10,6 +10,7 @@
 **Judging a period**
 
 - [How it judges](https://github.com/lapilli-project/lapilli/wiki/How-it-judges)
+- [Which backtest for which question](https://github.com/lapilli-project/lapilli/wiki/Which-backtest-for-which-question)
 - [Use `lapilli verdict`](https://github.com/lapilli-project/lapilli/wiki/Use-lapilli-verdict)
 - [The numbers](https://github.com/lapilli-project/lapilli/wiki/The-numbers,-and-how-to-count-them-again)
 - [What people did when a rule fired](https://github.com/lapilli-project/lapilli/wiki/What-people-did-when-a-rule-fired)
