@@ -116,6 +116,12 @@ the rule's team's editors, with "Propose this" on the rows that differ from the
 rule as it is ([serve.md](https://github.com/lapilli-project/lapilli/wiki/Keep-judging#rules-and-proposals)); an agent asks it with
 MCP's `sweep` ([mcp.md](https://github.com/lapilli-project/lapilli/wiki/Ask-it-from-an-agent)).
 
+For a pull request that moves a number or a `for`, add `--sweep-changed` to the
+comparison (`SWEEP=true` in the recipes, the action's `sweep`, `sweep` in a
+request to `lapilli serve`): for each rule the change tunes, the same table
+around the change, with the rule before and the change marked, in the comment
+beside it ([compare.md](https://github.com/lapilli-project/lapilli/wiki/Before-a-change-is-merged#the-numbers-around-a-change)).
+
 ## Metrics that arrive late
 
 ```sh
