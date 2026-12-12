@@ -455,6 +455,18 @@ jobs:
           status: true
 ```
 
+### Incidents from your incident tool
+
+`incidents-from` runs one of the recipes in
+[recipes/incidents](https://github.com/lapilli-project/lapilli/blob/main/recipes/incidents/README.md) from the action's own files
+and judges by its incidents, with `incidents-token` (a secret) and
+`incidents-env` for the recipe's settings, in one step: no step of your
+own before it. `impact-file` gives named impact signals, `for`, `match` and
+`lead` each, from a file in the commit the pull request goes into, as
+`incidents` does. [The action's
+README](https://github.com/lapilli-project/lapilli/blob/main/recipes/backtest/README.md#incidents-from-your-incident-tool) has
+what runs, what the token is kept from, and what `incidents-env` takes.
+
 ### Each host's status and token
 
 Each host sets it through its own API, and the token needs more than the
