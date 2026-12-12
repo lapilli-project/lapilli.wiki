@@ -557,6 +557,12 @@ as a `cluster` matcher. A Google Cloud cluster's name isn't in the
 resource, so with several clusters in one project, add `cluster` matchers
 to the expressions, or point `--prometheus` at that cluster's data alone.
 
+Lapilli finds the selectors by reading the expression, with a metric's name
+as Prometheus 3's lexer reads it: letters of any script, digits, `_`, `:` and
+`.`, so `http.server.requests` and `Expresión` are each one name, and get
+one matcher. A name with a character that isn't in that, or a label name with
+one, is written in quotes, as `{"http.server.requests"}` does.
+
 ---
 
 This page is copied from [docs/verdict.md](https://github.com/lapilli-project/lapilli/blob/main/docs/verdict.md), where it is changed: a pull request there changes it here.
