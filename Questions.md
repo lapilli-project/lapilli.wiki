@@ -118,8 +118,10 @@ Prometheus fired (`--alerts`) and firings recorded elsewhere (`--firings`)
 are judged as they are ([How it judges](https://github.com/lapilli-project/lapilli/wiki/How-it-judges)).
 
 Queries are replayed in PromQL, against any Prometheus-compatible API, and
-in LogQL, against Loki ([Rules on logs: Loki](https://github.com/lapilli-project/lapilli/wiki/Rules-on-logs-Loki)); SQL,
-Elasticsearch, InfluxDB and a cloud's own logs aren't
+in LogQL, against Loki ([Rules on logs: Loki](https://github.com/lapilli-project/lapilli/wiki/Rules-on-logs-Loki)). Grafana's rules on
+Elasticsearch and OpenSearch are replayed with `--grafana-searches`
+([how](https://github.com/lapilli-project/lapilli/wiki/Use-lapilli-verdict#grafana-rules-on-elasticsearch-and-opensearch)); SQL,
+InfluxDB and a cloud's own logs aren't
 ([What it doesn't do yet](https://github.com/lapilli-project/lapilli/wiki/What-it-doesn't-do-yet)). AWS, Azure and Google Cloud's
 managed Prometheus are read with `--auth`; Oracle Cloud has none, so on OKE
 give the Prometheus you run. The four clouds' own alarms are read with
