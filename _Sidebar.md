@@ -39,6 +39,7 @@
 **Every hour: `lapilli serve`**
 
 - [Keep judging](https://github.com/lapilli-project/lapilli/wiki/Keep-judging)
+- [A link from a notification to its firing](https://github.com/lapilli-project/lapilli/wiki/A-link-from-a-notification-to-its-firing)
 - [Notifications as they were sent](https://github.com/lapilli-project/lapilli/wiki/Notifications-as-they-were-sent)
 - [Changing rules](https://github.com/lapilli-project/lapilli/wiki/Changing-rules)
 - [Ask it from an agent](https://github.com/lapilli-project/lapilli/wiki/Ask-it-from-an-agent)

@@ -79,6 +79,9 @@ Lapilli is, and how to install it.
 - [Keep judging](https://github.com/lapilli-project/lapilli/wiki/Keep-judging): the ledger and its dashboard, teams, tasks and
   goals; checking it before it is deployed, the ledger in Postgres, several
   replicas, firings recorded elsewhere, tasks kept in step with a tracker
+- [A link from a notification to its firing](https://github.com/lapilli-project/lapilli/wiki/A-link-from-a-notification-to-its-firing): a link in
+  Slack, PagerDuty or email that opens the alert's firing, where whoever got
+  it says whether it needed action
 - [Notifications as they were sent](https://github.com/lapilli-project/lapilli/wiki/Notifications-as-they-were-sent): the notifications
   kept beside the firings, and why a firing paged no one
 - [Changing rules](https://github.com/lapilli-project/lapilli/wiki/Changing-rules): proposals, approval, and the change
