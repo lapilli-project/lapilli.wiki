@@ -37,6 +37,8 @@ Lapilli is, and how to install it.
 - [A cloud's own alarms](https://github.com/lapilli-project/lapilli/wiki/A-cloud's-own-alarms): judging what CloudWatch, Azure
   Monitor, Google Cloud and OCI alarms fired, and Datadog's monitors and
   New Relic's alert conditions
+- [New Relic's NRQL conditions](https://github.com/lapilli-project/lapilli/wiki/Use-lapilli-verdict#new-relics-nrql-conditions):
+  static conditions replayed against New Relic's own data
 - [Rules on logs: Loki](https://github.com/lapilli-project/lapilli/wiki/Rules-on-logs-Loki): LogQL rules replayed against Loki
 - [Who a firing reached, worked out](https://github.com/lapilli-project/lapilli/wiki/Who-a-firing-reached,-worked-out): given the
   alert manager's configuration, which receivers each firing reached, which
