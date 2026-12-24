@@ -39,6 +39,9 @@
 **Every hour: `lapilli serve`**
 
 - [Keep judging](https://github.com/lapilli-project/lapilli/wiki/Keep-judging)
+- [Teams and reports](https://github.com/lapilli-project/lapilli/wiki/Teams-and-reports)
+- [Running lapilli serve](https://github.com/lapilli-project/lapilli/wiki/Running-lapilli-serve)
+- [Connecting lapilli serve](https://github.com/lapilli-project/lapilli/wiki/Connecting-lapilli-serve)
 - [A link from a notification to its firing](https://github.com/lapilli-project/lapilli/wiki/A-link-from-a-notification-to-its-firing)
 - [Notifications as they were sent](https://github.com/lapilli-project/lapilli/wiki/Notifications-as-they-were-sent)
 - [Changing rules](https://github.com/lapilli-project/lapilli/wiki/Changing-rules)

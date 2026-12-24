@@ -45,7 +45,7 @@ lapilli verdict: say where the firings come from: one of --rules, --loaded-rules
 Give the rules to replay, or where firings were recorded;
 [How it judges](https://github.com/lapilli-project/lapilli/wiki/How-it-judges) says what each reads. `lapilli serve`
 says it without `--firings`, and adds `--firings-token-file`, for firings
-copied in ([Firings recorded elsewhere](https://github.com/lapilli-project/lapilli/wiki/Keep-judging#firings-recorded-elsewhere)).
+copied in ([Firings recorded elsewhere](https://github.com/lapilli-project/lapilli/wiki/Connecting-lapilli-serve#firings-recorded-elsewhere)).
 `--rule` is a regexp of rule names, not where the rules are: given a path, the
 message adds that `--rules` is for a file or a directory. Two of the flags
 together say `--rules and --alerts both say where the firings come from: give
@@ -460,7 +460,7 @@ lapilli serve: --ledger-url-file: the ledger's connection string asks for no ssl
 
 To a database on another machine, the connection string says
 `sslmode=verify-full`, or `require` or `disable` to go on unchecked
-([The ledger in Postgres](https://github.com/lapilli-project/lapilli/wiki/Keep-judging#the-ledger-in-postgres)).
+([The ledger in Postgres](https://github.com/lapilli-project/lapilli/wiki/Running-lapilli-serve#the-ledger-in-postgres)).
 
 ### `can't connect to the ledger's database`
 
@@ -487,7 +487,8 @@ An identity provider signs in whoever it knows, so with `--oidc-issuer` or
 `--proxy-jwt` only those a role names come in. `--external-url` is where
 people reach the UI; register its `/auth/callback` as the client's redirect
 URI. Roles need a sign-in to say who is who
-([Keep judging](https://github.com/lapilli-project/lapilli/wiki/Keep-judging), [design/signin.md](https://github.com/lapilli-project/lapilli/blob/main/docs/design/signin.md)).
+([Running lapilli serve](https://github.com/lapilli-project/lapilli/wiki/Running-lapilli-serve#signing-people-in),
+[design/signin.md](https://github.com/lapilli-project/lapilli/blob/main/docs/design/signin.md)).
 
 ### `signing in isn't set up right here`
 
@@ -526,7 +527,7 @@ The browser came back to `/auth/callback` without the cookie its sign-in
 began with, or with one this process can't read. Sign in again from the
 page. Behind several replicas, each signs its cookies with a key of its own
 unless they share `--session-key-file`: give them one
-([Several replicas](https://github.com/lapilli-project/lapilli/wiki/Keep-judging#several-replicas)).
+([Several replicas](https://github.com/lapilli-project/lapilli/wiki/Running-lapilli-serve#several-replicas)).
 
 ### `whom lapilli doesn't let in`
 
@@ -553,7 +554,8 @@ The first three: the reader's role doesn't allow the change (the third, to a rea
 roles, and admins give editors' on the Roles page. The last two: with no
 roles, everyone is an admin only when serve listens on loopback alone and
 signs no one in; beyond it, as the chart listens, everyone may only look.
-The log says at start which applies ([Keep judging](https://github.com/lapilli-project/lapilli/wiki/Keep-judging)).
+The log says at start which applies
+([Running lapilli serve](https://github.com/lapilli-project/lapilli/wiki/Running-lapilli-serve#who-may-change-what)).
 
 ### `doesn't answer to this host name`
 
@@ -580,7 +582,7 @@ replica mounts.
 Each item is `ok`, `problem` or `unknown`, with `why:` and, for a problem,
 `fix:`; it exits 1 with a problem. URLs and names are shown as the flag
 that gave them (`[--prometheus]`).
-[Before it is deployed](https://github.com/lapilli-project/lapilli/wiki/Keep-judging#before-it-is-deployed) says what it checks.
+[Before it is deployed](https://github.com/lapilli-project/lapilli/wiki/Running-lapilli-serve#before-it-is-deployed) says what it checks.
 
 ### `history.reach`
 
@@ -651,7 +653,7 @@ problem  backtest.issuers    no issuer's keys read
 
 The first is why serve stops at start, by the line, the entry and the
 key, never a value of the file's (serve's log quotes it): [Pull request
-backtests](https://github.com/lapilli-project/lapilli/wiki/Keep-judging#pull-request-backtests) says what an entry needs.
+backtests](https://github.com/lapilli-project/lapilli/wiki/Connecting-lapilli-serve#pull-request-backtests) says what an entry needs.
 The issuers then aren't asked. The second is serve's first check of a
 token, for the entries of that issuer, said by its number in the file
 unless it is a public CI's (GitHub's, gitlab.com, codeberg.org):
@@ -811,7 +813,7 @@ for at Grafana's 1s, fifteen times and more the work: give
 `--scrape-interval` there ([What it doesn't do yet](https://github.com/lapilli-project/lapilli/wiki/What-it-doesn't-do-yet)). For
 `lapilli serve`, `--yield-on-429`, `--guard` and `--catch-up-hours` keep
 it off the quota the alerts need ([design/quota.md](https://github.com/lapilli-project/lapilli/blob/main/docs/design/quota.md)), and
-[`lapilli preflight`](https://github.com/lapilli-project/lapilli/wiki/Keep-judging#before-it-is-deployed) estimates the
+[`lapilli preflight`](https://github.com/lapilli-project/lapilli/wiki/Running-lapilli-serve#before-it-is-deployed) estimates the
 requests and the time beforehand.
 
 ### serve's overview says "Nothing judged yet"

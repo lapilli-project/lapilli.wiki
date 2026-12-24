@@ -20,7 +20,7 @@
   metric, nor a rule that reads PromQL or LogQL beside them. `lapilli serve`
   searches them only for a backtest asked of it, never in its runs, and for a
   pull request's backtest only what its rules in effect search already
-  ([serve.md](https://github.com/lapilli-project/lapilli/wiki/Keep-judging#backtests-that-search-elasticsearch-or-opensearch)).
+  ([serve-connecting.md](https://github.com/lapilli-project/lapilli/wiki/Connecting-lapilli-serve#backtests-that-search-elasticsearch-or-opensearch)).
   A Grafana that ignores each query's
   own range in a batch is told by its answers differing from one evaluation
   asked alone; data alike in every window can't show it, and gives the same

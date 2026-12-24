@@ -36,7 +36,7 @@ firings came; not what needs a rule's condition: longer `for`s, near misses,
 an alarm on forty instances is one firing while any of them is in alarm.
 The scripts' README says what each counts. `lapilli serve` takes them as
 they come and keeps them past what the cloud keeps: see
-[Firings recorded elsewhere](https://github.com/lapilli-project/lapilli/wiki/Keep-judging#firings-recorded-elsewhere).
+[Firings recorded elsewhere](https://github.com/lapilli-project/lapilli/wiki/Connecting-lapilli-serve#firings-recorded-elsewhere).
 
 Read through the cloud's API with `--alarms SOURCE=URL` too, an alarm
 Lapilli doesn't replay and its history copied in under `SOURCE` are one
@@ -97,7 +97,7 @@ Datadog's metric history. Without `--datadog` they aren't read, and nothing is
 asked of Datadog. With `--alarms SOURCE=URL`, the same URL as `--datadog`'s,
 it reads them from Datadog instead (`GET /api/v1/monitor`), and so does
 `lapilli serve`, which replays them in its runs
-([serve.md](https://github.com/lapilli-project/lapilli/wiki/Keep-judging#datadogs-monitors)).
+([serve-connecting.md](https://github.com/lapilli-project/lapilli/wiki/Connecting-lapilli-serve#datadogs-monitors)).
 
 ```sh
 lapilli verdict --datadog https://api.datadoghq.com \

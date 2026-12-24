@@ -116,7 +116,7 @@ tool has told people already. The port takes one write at a time, 20 a second,
 and the ledger keeps 20,000 copied incidents at most.
 
 In the chart, `serve.jobsAPI.copy` runs these scripts as CronJobs
-([Copying incidents and opening pull requests from the chart](https://github.com/lapilli-project/lapilli/wiki/Keep-judging#copying-incidents-and-opening-pull-requests-from-the-chart)).
+([Copying incidents and opening pull requests from the chart](https://github.com/lapilli-project/lapilli/wiki/Connecting-lapilli-serve#copying-incidents-and-opening-pull-requests-from-the-chart)).
 
 ---
 

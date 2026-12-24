@@ -58,15 +58,15 @@ It writes nothing to the systems it reads: it asks them questions and
 changes none of them ([Commands](https://github.com/lapilli-project/lapilli/wiki/Commands#lapilli-verdict)).
 `lapilli preflight` writes nothing at all: every request it sends goes
 through an allowlist that refuses any other, and it opens the ledger
-read-only ([Before it is deployed](https://github.com/lapilli-project/lapilli/wiki/Keep-judging#before-it-is-deployed)).
+read-only ([Before it is deployed](https://github.com/lapilli-project/lapilli/wiki/Running-lapilli-serve#before-it-is-deployed)).
 
 ## What `lapilli serve` keeps
 
 `lapilli serve` keeps a ledger: one SQLite file (`ledger.db` in the
 directory `--ledger` names), or a Postgres database whose connection
 string is in the file `--ledger-url-file` names
-([What the ledger keeps](https://github.com/lapilli-project/lapilli/wiki/Keep-judging#what-the-ledger-keeps),
-[The ledger in Postgres](https://github.com/lapilli-project/lapilli/wiki/Keep-judging#the-ledger-in-postgres)). The schema
+([What the ledger keeps](https://github.com/lapilli-project/lapilli/wiki/Running-lapilli-serve#what-the-ledger-keeps),
+[The ledger in Postgres](https://github.com/lapilli-project/lapilli/wiki/Running-lapilli-serve#the-ledger-in-postgres)). The schema
 under [internal/ledger/schema](https://github.com/lapilli-project/lapilli/blob/main/internal/ledger/schema) says what is in
 it:
 
@@ -113,8 +113,8 @@ first ([Upgrading](https://github.com/lapilli-project/lapilli/wiki/Upgrading#bef
 ## Who can see and change it
 
 `lapilli serve` listens on `127.0.0.1:8080` unless told otherwise
-([Signing people in](https://github.com/lapilli-project/lapilli/wiki/Keep-judging#signing-people-in),
-[Who may change what](https://github.com/lapilli-project/lapilli/wiki/Keep-judging#who-may-change-what)).
+([Signing people in](https://github.com/lapilli-project/lapilli/wiki/Running-lapilli-serve#signing-people-in),
+[Who may change what](https://github.com/lapilli-project/lapilli/wiki/Running-lapilli-serve#who-may-change-what)).
 
 - Sign-in, one of three: `--oidc-issuer` (Lapilli signs people in with an
   OpenID Connect provider); `--proxy-jwt` (the JWT a sign-in in front
@@ -133,7 +133,7 @@ first ([Upgrading](https://github.com/lapilli-project/lapilli/wiki/Upgrading#bef
   roles say otherwise.
 - Posts from other sites are refused, the pages run no scripts, and only
   the host names it is reached by are answered
-  ([Behind a proxy](https://github.com/lapilli-project/lapilli/wiki/Keep-judging#behind-a-proxy)).
+  ([Behind a proxy](https://github.com/lapilli-project/lapilli/wiki/Running-lapilli-serve#behind-a-proxy)).
 
 The other ports exist only when a flag turns them on, each with a way in
 of its own, none of which is the UI's sign-in
@@ -144,7 +144,7 @@ of its own, none of which is the UI's sign-in
 | `--jobs-listen` | incidents, firings copied in, tasks kept in step with a tracker, and the changes recipes read | a bearer token for each kind (`--incidents-token-file`, `--firings-token-file`, `--tasks-token-file`, `--changes-recipe-token-file`), 16 characters at least, no two alike ([The jobs port](https://github.com/lapilli-project/lapilli/wiki/The-HTTP-API#the-jobs-port)) |
 | `--notifications-listen` | notifications from Alertmanager, Grafana, Amazon SNS, Azure, Google Cloud and OCI | a token (`--notifications-token-file`), Grafana's HMAC signature, or SNS's signature ([The notifications port](https://github.com/lapilli-project/lapilli/wiki/The-HTTP-API#the-notifications-port)) |
 | `--backtest-listen` | a pull request's rules from a CI job | an ID token checked against the issuers, audiences and claims `--backtest-trust` names, or a plain token it names ([The backtest port](https://github.com/lapilli-project/lapilli/wiki/The-HTTP-API#the-backtest-port)) |
-| `--metrics-listen` | `/metrics` and the health checks, nothing else | nothing: let only Prometheus reach it ([Behind a proxy](https://github.com/lapilli-project/lapilli/wiki/Keep-judging#behind-a-proxy)) |
+| `--metrics-listen` | `/metrics` and the health checks, nothing else | nothing: let only Prometheus reach it ([Behind a proxy](https://github.com/lapilli-project/lapilli/wiki/Running-lapilli-serve#behind-a-proxy)) |
 
 `/mcp` is on the UI's port, behind the same sign-in. An agent reads what
 the pages show; with `--mcp-compare` it can replay a change, and with
@@ -159,8 +159,8 @@ Each of these is off until you give the flag or setting.
 |---|---|---|
 | The report | a Slack webhook | `lapilli verdict --slack-webhook-file` |
 | The metrics | a Pushgateway | `lapilli verdict --push` |
-| The weekly digest, a team's digest, and reports people schedule | Slack webhooks, the notice webhook | `--slack-webhook-file`, `--team-digest`, `--report-dest` ([Keep judging](https://github.com/lapilli-project/lapilli/wiki/Keep-judging)) |
-| What happens (a task made, an incident written down, a source down) | a webhook, and Slack | `--notify-webhook-file`, `--notify-slack`, `--webhook-dest` ([Notices to a webhook and Slack](https://github.com/lapilli-project/lapilli/wiki/Keep-judging#notices-to-a-webhook-and-slack)) |
+| The weekly digest, a team's digest, and reports people schedule | Slack webhooks, the notice webhook | `--slack-webhook-file`, `--team-digest`, `--report-dest` ([Teams and reports](https://github.com/lapilli-project/lapilli/wiki/Teams-and-reports)) |
+| What happens (a task made, an incident written down, a source down) | a webhook, and Slack | `--notify-webhook-file`, `--notify-slack`, `--webhook-dest` ([Notices to a webhook and Slack](https://github.com/lapilli-project/lapilli/wiki/Teams-and-reports#notices-to-a-webhook-and-slack)) |
 | Requests for the history and the rules | the APIs you name | `--prometheus`, `--loki`, `--grafana`, `--ruler`, `--alarms` |
 | Requests for sign-in | your OpenID Connect provider; with `--proxy-jwt google-iap` or `aws-alb`, the keys' URLs of Google or of the load balancer's region | `--oidc-issuer`, `--proxy-jwt` |
 | One request, to confirm a subscription | an Amazon SNS host only | `--notifications-sns` |
@@ -169,7 +169,7 @@ Each of these is off until you give the flag or setting.
 A post to a webhook can be signed with `--notify-webhook-secret-file` (and
 `--webhook-dest-secret-file` for each `--webhook-dest`), so a receiver can tell
 it came from your Lapilli
-([Signed posts to the webhook](https://github.com/lapilli-project/lapilli/wiki/Keep-judging#signed-posts-to-the-webhook)).
+([Signed posts to the webhook](https://github.com/lapilli-project/lapilli/wiki/Teams-and-reports#signed-posts-to-the-webhook)).
 Without the flag a post carries no signature. `serve` follows no redirects
 on what it posts.
 
@@ -180,7 +180,7 @@ What is posted holds rule names, labels, incident titles and counts.
 The scripts in [recipes](https://github.com/lapilli-project/lapilli/blob/main/recipes) run apart from Lapilli, with tokens of
 their own, and send where they are told. Those that keep tasks in step with
 a tracker make an issue there for each open task
-([Tasks kept in step with a tracker](https://github.com/lapilli-project/lapilli/wiki/Keep-judging#tasks-kept-in-step-with-a-tracker)).
+([Tasks kept in step with a tracker](https://github.com/lapilli-project/lapilli/wiki/Connecting-lapilli-serve#tasks-kept-in-step-with-a-tracker)).
 
 ## What it can change in your systems
 
@@ -217,8 +217,8 @@ read from files, not given as flags. The connection string is said
 nowhere: not in a log, an error, a page, `/metrics` or an answer to an
 agent. A signing key and the signatures are never shown or logged, and the
 Sources page shows an error without a credential to anyone
-([The ledger in Postgres](https://github.com/lapilli-project/lapilli/wiki/Keep-judging#the-ledger-in-postgres),
-[Signed posts to the webhook](https://github.com/lapilli-project/lapilli/wiki/Keep-judging#signed-posts-to-the-webhook),
+([The ledger in Postgres](https://github.com/lapilli-project/lapilli/wiki/Running-lapilli-serve#the-ledger-in-postgres),
+[Signed posts to the webhook](https://github.com/lapilli-project/lapilli/wiki/Teams-and-reports#signed-posts-to-the-webhook),
 [Sources and the activity log](https://github.com/lapilli-project/lapilli/wiki/Keep-judging#sources-and-the-activity-log)).
 Showing a token or a webhook's URL is treated as a vulnerability
 ([SECURITY.md](https://github.com/lapilli-project/lapilli/blob/main/SECURITY.md)).

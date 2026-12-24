@@ -76,9 +76,16 @@ Lapilli is, and how to install it.
 
 ## Every hour: `lapilli serve`
 
-- [Keep judging](https://github.com/lapilli-project/lapilli/wiki/Keep-judging): the ledger and its dashboard, teams, tasks and
-  goals; checking it before it is deployed, the ledger in Postgres, several
-  replicas, firings recorded elsewhere, tasks kept in step with a tracker
+- [Keep judging](https://github.com/lapilli-project/lapilli/wiki/Keep-judging): the ledger and its dashboard, rules and
+  proposals, measures and goals, and rules held to expectations
+- [Teams and reports](https://github.com/lapilli-project/lapilli/wiki/Teams-and-reports): teams and what they own, the weekly
+  digest, reports on a schedule, and who is told what
+- [Running lapilli serve](https://github.com/lapilli-project/lapilli/wiki/Running-lapilli-serve): checking it before it is
+  deployed, installing and upgrading, the ledger in Postgres, several
+  replicas, signing people in and who may change what
+- [Connecting lapilli serve](https://github.com/lapilli-project/lapilli/wiki/Connecting-lapilli-serve): pull request backtests,
+  New Relic and Datadog, firings recorded elsewhere, and tasks kept in step
+  with a tracker
 - [A link from a notification to its firing](https://github.com/lapilli-project/lapilli/wiki/A-link-from-a-notification-to-its-firing): a link in
   Slack, PagerDuty or email that opens the alert's firing, where whoever got
   it says whether it needed action

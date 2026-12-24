@@ -19,7 +19,7 @@ Two kinds of series are in it:
 - **What the process counts**: its runs, its requests to the history, the
   notices it sent. Counters (`_total`) start at 0 when the process starts.
   On several replicas, what the leader does is counted in the leader's pod
-  alone ([Several replicas](https://github.com/lapilli-project/lapilli/wiki/Keep-judging#several-replicas)).
+  alone ([Several replicas](https://github.com/lapilli-project/lapilli/wiki/Running-lapilli-serve#several-replicas)).
 
 A series is there only once there is something for it, as each table says:
 a rule that didn't fire in the seven days has no `lapilli_rule_firings`.
@@ -43,7 +43,7 @@ changelog: the `lapilli_serve_history_*` counters,
 
 Each rule's series are labelled `rule`, its name; `severity`, when the rule
 has one; and `team`, when a team owns it (by a note, a name pattern or
-labels: [Keep judging](https://github.com/lapilli-project/lapilli/wiki/Keep-judging)). What a white and a black stone are, and
+labels: [Teams and reports](https://github.com/lapilli-project/lapilli/wiki/Teams-and-reports#teams-quiet-windows-and-tasks)). What a white and a black stone are, and
 the rest of the words, is in [The numbers](https://github.com/lapilli-project/lapilli/wiki/The-numbers,-and-how-to-count-them-again#a-white-or-a-black-stone).
 
 | Metric | Labels | What it counts |
@@ -172,7 +172,8 @@ checked them, from the ledger: no series with none held.
 
 ## What Lapilli came to
 
-The Outcomes page's numbers ([Keep judging](https://github.com/lapilli-project/lapilli/wiki/Keep-judging)), from the ledger.
+The Outcomes page's numbers
+([Teams and reports](https://github.com/lapilli-project/lapilli/wiki/Teams-and-reports#whether-lapilli-earns-its-keep)), from the ledger.
 
 | Metric | Labels | What it counts |
 |---|---|---|
@@ -248,7 +249,7 @@ in the `lapilli_serve_history_*` counters too.
 ## Firings copied in
 
 With `--firings-token-file`, or once firings have been copied in from a
-source ([Firings recorded elsewhere](https://github.com/lapilli-project/lapilli/wiki/Keep-judging#firings-recorded-elsewhere)):
+source ([Firings recorded elsewhere](https://github.com/lapilli-project/lapilli/wiki/Connecting-lapilli-serve#firings-recorded-elsewhere)):
 
 | Metric | Labels | What it counts |
 |---|---|---|
@@ -295,7 +296,7 @@ With a sign-in of lapilli's own (`--oidc-issuer`) or a proxy's signed header
 ## Replicas
 
 On a Postgres ledger, which replicas share
-([Several replicas](https://github.com/lapilli-project/lapilli/wiki/Keep-judging#several-replicas),
+([Several replicas](https://github.com/lapilli-project/lapilli/wiki/Running-lapilli-serve#several-replicas),
 [design/replicas.md](https://github.com/lapilli-project/lapilli/blob/main/docs/design/replicas.md)):
 
 | Metric | Labels | What it counts |
