@@ -289,6 +289,8 @@ coincidences.
 A link in each notification can open its firing at `/firing`, where the
 person who got the alert answers while they still know: the templates to
 paste and how the firing is found are in [firing-links.md](https://github.com/lapilli-project/lapilli/wiki/A-link-from-a-notification-to-its-firing).
+Opened before the run that records the firing, it keeps the answer to "did
+this need someone to act?" and attaches it then (schema 038).
 
 ## Who a firing reached
 
